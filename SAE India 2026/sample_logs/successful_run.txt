@@ -1,0 +1,24 @@
+========== SYSTEM BOOT ==========
+Mission script starting
+Waiting 8s for camera initialization
+Locking servo at startup
+Camera opened successfully
+Entering QR scan loop
+QR DETECTED: PAYLOAD DROP
+Payload drop scheduled in 10 seconds
+Countdown: 9s
+Countdown: 8s
+Countdown: 7s
+Countdown: 6s
+Countdown: 5s
+Countdown: 4s
+Countdown: 3s
+Countdown: 2s
+Countdown: 1s
+DROP TIME REACHED
+Opening servo (DROP)
+Centering servo
+Closing servo (LOCK)
+PAYLOAD DROP COMPLETED
+Camera released
+MISSION COMPLETE
